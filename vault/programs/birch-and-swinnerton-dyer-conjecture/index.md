@@ -25,7 +25,7 @@ Prove or disprove that, for every elliptic curve E over the rational numbers, th
 
 ## Steps
 
-- [[programs/birch-and-swinnerton-dyer-conjecture/pm-006-formalize|Formalize Birch and Swinnerton-Dyer Conjecture in Lean 4]] `verified` · w20
+- [[programs/birch-and-swinnerton-dyer-conjecture/pm-006-formalize|Formalize Birch and Swinnerton-Dyer Conjecture in Lean 4]] `open` · w20
 - [[programs/birch-and-swinnerton-dyer-conjecture/pm-006-frontier|Map barriers, subcases & attack frontier for Birch and Swinnerton-Dyer Conjecture]] `verified` · w30
 
 <!-- agihome:end -->

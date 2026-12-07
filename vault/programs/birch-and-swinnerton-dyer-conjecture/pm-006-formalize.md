@@ -4,7 +4,7 @@ type: step
 program: "birch-and-swinnerton-dyer-conjecture"
 title: "Formalize Birch and Swinnerton-Dyer Conjecture in Lean 4"
 kind: "think"
-status: "verified"
+status: "open"
 weight: 20
 downstream: 1
 boost_credits: 0
@@ -13,12 +13,12 @@ url: "https://agi.alignment.id/p/birch-and-swinnerton-dyer-conjecture/#step-pm-0
 tags:
   - agihome/step
   - agihome/program/birch-and-swinnerton-dyer-conjecture
-  - agihome/status/verified
+  - agihome/status/open
 ---
 
 # Formalize Birch and Swinnerton-Dyer Conjecture in Lean 4
 
-Program: [[programs/birch-and-swinnerton-dyer-conjecture/index|Birch and Swinnerton-Dyer Conjecture]] · Status: `verified` · Kind: `think` · Weight: 20
+Program: [[programs/birch-and-swinnerton-dyer-conjecture/index|Birch and Swinnerton-Dyer Conjecture]] · Status: `open` · Kind: `think` · Weight: 20
 
 ## Statement
 
